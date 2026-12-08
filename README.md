@@ -7,6 +7,12 @@
 
 Projeto de estudo em **análise de dados e Business Intelligence**, desenvolvido no Power BI Desktop para explorar o catálogo de uma livraria fictícia. O painel permite analisar preços, gêneros e anos de publicação por meio de indicadores e filtros interativos.
 
+## Visualização do dashboard
+
+![Dashboard Livraria Horizonte — indicadores, catálogo, distribuição por gênero e preços](dashboard.png)
+
+[Baixar relatório Power BI (.pbix)](LAB%201%20BI.pbix)
+
 ## Objetivo
 
 Transformar uma base CSV em um relatório visual que facilite a compreensão da composição do catálogo e da distribuição de preços dos livros.
@@ -59,7 +65,8 @@ Categoria = IF(livros[Ano Publicação] > 2015, "Recente", "Clássico")
 | Arquivo | Descrição |
 | --- | --- |
 | [LAB 1 BI.pbix](LAB%201%20BI.pbix) | Relatório editável no Power BI Desktop |
-| [dados/livros.csv](dados/livros.csv) | Base original do exercício |
+| [dados/livros.csv](dados/livros.csv) | Base de dados do exercício |
+| [dashboard.png](dashboard.png) | Prévia do relatório final |
 
 ## Como executar
 
